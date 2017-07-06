@@ -15,16 +15,15 @@ to perform each of these activities.
 ![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/tianocore-docs/tianocore-docs.github.io/master/plantuml/GitBookOverview.puml?version=3)
 
 * [Register for Services](TianoCore-Documents-Services)
-* [Install Required Tools - Windows]() 
-* [Install Required Tools - Linux]() 
-* [Document Layout]() 
-* [Editing Documents]() 
-* [Commit Message Format]() 
-* [Patch Review Process]() 
-* [TianoCore Bugzilla Document Issues]() 
-* [Releasing Documents]() 
-* [Adding a Document]() 
-* [Removing a Document]() 
+* [Install Required Tools](TianoCore-Documents-Required-Tools) 
+* [Document Layout](TianoCore-Documents-Layout) 
+* [Editing Documents](TianoCore-Documents-Editing) 
+* [Commit Message Format](TianoCore-Documents-Commit-Message-Format) 
+* [Patch Review Process](TianoCore-Documents-Patch-Review-Process) 
+* [TianoCore Bugzilla Document Issues](TianoCore-Documents-Bugzilla-Process) 
+* [Releasing Documents](TianoCore-Documents-Releasing) 
+* [Adding a Document](TianoCore-Documents-Adding) 
+* [Removing a Document](TianoCore-Documents-Removing) 
 
 # Resources
 
