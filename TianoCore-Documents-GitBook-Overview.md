@@ -14,7 +14,7 @@ to perform each of these activities.
 
 ![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/tianocore-docs/tianocore-docs.github.io/master/plantuml/GitBookOverview.puml?version=3)
 
-* [Register for Services]()
+* [Register for Services](TianoCore-Documents-Services)
 * [Install Required Tools - Windows]() 
 * [Install Required Tools - Linux]() 
 * [Document Layout]() 
