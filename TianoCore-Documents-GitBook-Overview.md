@@ -14,17 +14,17 @@ to perform each of these activities.
 
 ![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/tianocore-docs/tianocore-docs.github.io/master/plantuml/GitBookOverview.puml?version=2)
 
-* Register for Services
-* Install Required Tools (Windows)
-* Install Required Tools (Linux)
-* Document Layout
-* Editing Documents
-* Commit Message Format
-* Patch Review Process
-* TianoCore Bugzilla Document Issues
-* Releasing Documents
-* Adding a Document (Administrator)
-* Removing a Document (Administrator)
+* [Register for Services]()
+* [Install Required Tools - Windows]() 
+* [Install Required Tools - Linux]() 
+* [Document Layout]() 
+* [Editing Documents]() 
+* [Commit Message Format]() 
+* [Patch Review Process]() 
+* [TianoCore Bugzilla Document Issues]() 
+* [Releasing Documents]() 
+* [Adding a Document]() 
+* [Removing a Document]() 
 
 # Resources
 
