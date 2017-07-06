@@ -12,7 +12,7 @@ services and the types of activities that are performed by developers and
 administrators.  The sections that follow provide the information required
 to perform each of these activities.
 
-![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/tianocore-docs/tianocore-docs.github.io/master/plantuml/GitBookOverview.puml?version=2)
+![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/tianocore-docs/tianocore-docs.github.io/master/plantuml/GitBookOverview.puml?version=3)
 
 * [Register for Services]()
 * [Install Required Tools - Windows]() 
