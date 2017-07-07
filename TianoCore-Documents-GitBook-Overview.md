@@ -19,8 +19,6 @@ to perform each of these activities.
 * [Document Layout](TianoCore-Documents-Layout) 
 * [Editing Documents](TianoCore-Documents-Editing) 
 * [Commit Message Format](TianoCore-Documents-Commit-Message-Format) 
-* [Patch Review Process](TianoCore-Documents-Patch-Review-Process) 
-* [TianoCore Bugzilla Document Issues](TianoCore-Documents-Bugzilla-Process) 
 * [Releasing Documents](TianoCore-Documents-Releasing) 
 * [Adding a Document](TianoCore-Documents-Adding) 
 * [Removing a Document](TianoCore-Documents-Removing) 
