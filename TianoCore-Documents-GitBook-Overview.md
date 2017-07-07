@@ -17,6 +17,7 @@ follow provide the information required to perform these activities.
 * [Install Required Tools](TianoCore-Documents-Required-Tools) 
 * [Document Layout](TianoCore-Documents-Layout) 
 * [Editing Documents](TianoCore-Documents-Editing) 
+* [MarkDown File Headers](TianoCore-Documents-MarkDown-File-Headers)
 * [Commit Message Format](TianoCore-Documents-Commit-Message-Format) 
 * [Releasing Documents](TianoCore-Documents-Releasing) 
 * [Adding a Document](TianoCore-Documents-Adding) 
