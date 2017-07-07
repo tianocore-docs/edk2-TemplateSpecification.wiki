@@ -14,6 +14,8 @@
 
 # Installing Tools for Windows systems
 
+## Installing Optional Tools for Windows systems
+
 # Installing Tools for UNIX-Like systems
 
 1) Configure proxies
