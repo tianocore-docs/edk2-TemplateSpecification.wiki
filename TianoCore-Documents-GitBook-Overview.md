@@ -36,3 +36,4 @@ to perform each of these activities.
 * [GitBook Editor](https://www.gitbook.com/editor)
 * [PlantUML](http://plantuml.com)
 * [PlantUML Language Specification](http://plantuml.com/sitemap-language-specification)
+* [EDK II Draft Specifications](https://github.com/tianocore/tianocore.github.io/wiki/EDK-II-Draft-Specification)
