@@ -28,19 +28,21 @@ to these DRAFT versions for all developers.
 9) Add link to Bugzilla issue along with title to Revision History in `README.md`
 10) Edit document source files to resolve the Bugzilla issue
 11) Do local builds of the document to review changes and formatting
-12) Commit changes to local branch with link to Bugzilla issue in commit message
-13) Push branch to developer's fork of the documents repository
+12) Run BaseTools/Scripts/PatchCheck.py to check commit contents.
+13) Commit changes to local branch with link to Bugzilla issue in commit message
+14) Push branch to developer's fork of the documents repository
     * GitBook project linked to developer's fork of the document can also be setup
       and used to review the changes and formatting before sending patch review 
       email to the community.
-13) Send patch review email to edk2-devel.  
+15) Send patch review email to edk2-devel.  
     * Add link to branch in developer's fork to summary email
     * Add links to GitHub word difference view of each patch to summary email 
-14) Discuss patches on edk2-devel until all issues resolved and Reviewed-by received.
-15) Update commit messages with Reviewed-by lines
-16) Sync with tianocore-docs document repository `master` branch
-17) Push change from developer branch to tianocore-docs repository `master` branch
-18) Update Bugzilla issue with link to GitHub commit and update state to Resolved/Fixed
+16) Discuss patches on edk2-devel until all issues resolved and Reviewed-by received.
+17) Update commit messages with Reviewed-by lines
+18) Sync with tianocore-docs document repository `master` branch
+19) Run BaseTools/Scripts/PatchCheck.py to check commit contents.
+20) Push change from developer branch to tianocore-docs repository `master` branch
+21) Update Bugzilla issue with link to GitHub commit and update state to Resolved/Fixed
 
 # Example editing Draft of _EDK II Template Specification_
 
@@ -114,8 +116,8 @@ these steps. Items in example commands surrounded by `<>` need to be substituted
   git checkout -b Bugzilla_<ID>_<Title>
   ```
 
-* If changes are document by other during the edit process, then the 
-  following command updates the local branch from tianocore-docs.  If there
+* If changes are made to the document by others during the edit process, then
+  the following command updates the local branch from tianocore-docs.  If there
   are any merge conflicts, then those must be resolved locally. 
 
   ```
@@ -163,17 +165,25 @@ these steps. Items in example commands surrounded by `<>` need to be substituted
   Contributed-under: TianoCore Contribution Agreement 1.1
   Signed-off-by: Michael Kinney <michael.d.kinney@intel.com>
   ```
+* Use PatchCheck.py from the edk2 project to verify the commits in the 
+  local branch.  Fix all issues and update local commits.
+
+  ```
+  PatchCheck.py master..
+  ```
 
 * Push changes to the personal fork of the document.  *WARNING*: This makes 
-  the changes public.  The `--dry-run` flag can be used to review the set of
-  commits before they are pushed.
-
-  ```
-  git push --dry-run --set-upstream origin Bugzilla_<ID>_<Title>
-  ```
+  the changes public.  
 
   ```
   git push --set-upstream origin Bugzilla_<ID>_<Title>
+  ```
+
+  The `--dry-run` flag can be used to review the set of commits before they
+  are pushed.
+
+  ```
+  git push --dry-run --set-upstream origin Bugzilla_<ID>_<Title>
   ```
 
 * Send patch review email to `edk2-devel` with changes between current branch and `master`.
@@ -236,6 +246,13 @@ these steps. Items in example commands surrounded by `<>` need to be substituted
   Contributed-under: TianoCore Contribution Agreement 1.1
   Signed-off-by: Michael Kinney <michael.d.kinney@intel.com>
   Reviewed-by: Yonghong Zhu <yonghong.zhu@intel.com>
+  ```
+
+* Use PatchCheck.py from the edk2 project to verify the commits in the 
+  local branch.  Fix all issues and update local commits.
+
+  ```
+  PatchCheck.py master..
   ```
 
 * Push changes from local branch with the approved changed the tianocore-docs
