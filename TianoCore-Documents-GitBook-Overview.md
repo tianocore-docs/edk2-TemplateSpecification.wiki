@@ -5,12 +5,11 @@ The [TianoCore](http://www.tianocore.org) Project uses the
 specifications are implemented using the Markdown document source format
 and stored in GitHub repositories in the 
 [TianoCore-Docs](https://github.com/tianocore-docs) project. These specifications
-may be published as web pages, PDF, MOBI, and EPUB formats and links to
-the published documents are provided in the TianoCore Wiki pages for specific
-projects or releases.  The figure below shows the relationships between these
-services and the types of activities that are performed by developers and
-administrators.  The sections that follow provide the information required
-to perform each of these activities.
+may be published in HTML, PDF, MOBI, and EPUB formats and links to the published
+documents are provided in the TianoCore Wiki pages for specific projects or releases.
+The figure below shows the relationships between these services and the types of
+activities that are performed by developers and administrators.  The sections that
+follow provide the information required to perform these activities.
 
 ![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/tianocore-docs/tianocore-docs.github.io/master/plantuml/GitBookOverview.puml?version=4)
 
