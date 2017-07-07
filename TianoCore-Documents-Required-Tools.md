@@ -37,7 +37,7 @@
 4) Install and Initialize NPM
 
    ```
-   sudo dnf -y install npm`
+   sudo dnf -y install npm
    cd ~
    npm init -y
    ```
