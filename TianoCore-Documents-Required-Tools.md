@@ -66,7 +66,7 @@
 
 # Verify Tool Installation
 
-1) Run the following commands to clone the EDK II Template Specification to
+1) Run the following commands to clone the _EDK II Template Specification_ to
    a local directory and build this specification to MOBI, EPUB, PDF, and 
    HTML formats.
 
