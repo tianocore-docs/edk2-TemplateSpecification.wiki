@@ -14,8 +14,53 @@
 
 # Installing Tools for Windows systems
 
+1) Configure proxies
+
+2) Install GIT
+
+   https://git-scm.com/download/win
+
+   **NOTE**: Sometimes GIT needs to be configured to use `https://`
+   paths instead of `git://` paths.  If any of the NPM installation
+   steps fail, then try updating the GIT global configuration using
+   the following command:
+
+   ```
+   git config --global --add url.https://.insteadof git://
+   ```
+
+3) Install latest version of Calibre
+
+   https://calibre-ebook.com/download
+
+4) Install and Initialize NPM (LTS version)
+
+   https://nodejs.org/en
+
+   **Note**: NPM may have to also be configured for a proxy. Replace the 
+   path in the following commands with the required proxy settings.
+  
+   ```
+   npm config set proxy http://proxy.company.com:8080
+   npm config set https-proxy http://proxy.company.com:8080
+   ```
+
+5) Open a command prompt and install gitbook-cli
+
+   ```
+   npm install -g gitbook-cli
+   ```
 ## Installing Optional Tools for Windows systems
 
+1) Install Pandoc
+ 
+   http://pandoc.org/installing.html#windows
+
+2) Open a command prompt and install gitbook-convert
+
+   ```
+   npm install -g gitbook-convert
+   ```
 # Installing Tools for UNIX-Like systems
 
 1) Configure proxies
@@ -71,7 +116,6 @@
    HTML formats.
 
    ``` 
-   cd ~
    mkdir tianocore-docs
    cd tianocore-docs
    git clone https://github.com/tianocore-docs/edk2-TemplateSpecification.git
