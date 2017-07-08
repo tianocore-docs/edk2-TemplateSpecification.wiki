@@ -61,6 +61,9 @@
    ```
    npm install -g gitbook-convert
    ```
+
+3) Install GitBook Editor from https://www.gitbook.com/editor/windows
+
 # Installing Tools for UNIX-Like systems
 
 1) Configure proxies
