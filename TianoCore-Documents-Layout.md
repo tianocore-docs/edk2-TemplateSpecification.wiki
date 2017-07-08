@@ -187,18 +187,8 @@ figures.  The `SUMMARY.md` file provides a link to the `TABLES.md` file and
 * [1 Introduction](1_introduction/README.md#1-introduction)
 ```
 
-https://github.com/tianocore-docs/edk2-BuildSpecification/blob/master/SUMMARY.md
-
-https://github.com/tianocore-docs/edk2-BuildSpecification/blob/master/TABLES.md
-
-https://github.com/tianocore-docs/edk2-BuildSpecification/blob/master/FIGURES.md
-
-
-
-
-
-
-
-
+* https://github.com/tianocore-docs/edk2-BuildSpecification/blob/master/SUMMARY.md
+* https://github.com/tianocore-docs/edk2-BuildSpecification/blob/master/TABLES.md
+* https://github.com/tianocore-docs/edk2-BuildSpecification/blob/master/FIGURES.md
 
 [Back to TianoCore Documents Overview](TianoCore-Documents-GitBook-Overview)
