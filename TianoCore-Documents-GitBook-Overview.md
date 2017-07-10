@@ -97,6 +97,7 @@ master    /      /
 * [edk2-devel email list](https://lists.01.org/mailman/listinfo/edk2-devel)
 * [GitHub TianoCore](https://github.com/tianocore)
 * [GitHub TianoCore-Docs](https://github.com/tianocore-docs)
+* [GitBook TianoCore-Docs](https://www.gitbook.com/@edk2-docs)
 * [TianoCore Bugzilla](https://bugzilla.tianocore.org)
 * [GitBook](https://www.gitbook.com)
 * [GitBook ToolChain Documentation](https://toolchain.gitbook.com/)
