@@ -5,13 +5,14 @@ The [TianoCore](http://www.tianocore.org) Project uses the
 specifications are implemented using the Markdown document source format
 and stored in GitHub repositories in the 
 [TianoCore-Docs](https://github.com/tianocore-docs) project. These specifications
-may be published in HTML, PDF, MOBI, and EPUB formats and links to the published
-documents are provided in the TianoCore Wiki pages for specific projects or releases.
-The figure below shows the relationships between these services and the types of
-activities that are performed by developers and administrators.  The sections that
-follow provide the information required to perform these activities.
+may be published in HTML, PDF, MOBI, and EPUB formats from the 
+[GitBook TianoCore-Docs](https://www.gitbook.com/@edk2-docs) project and links to the
+published documents are provided in the TianoCore Wiki pages for specific projects or
+releases. The figure below shows the relationships between these services and the
+types of activities that are performed by developers and administrators.  The sections
+that follow provide the information required to perform these activities.
 
-![GitBookOverviewe](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/tianocore-docs/edk2-TemplateSpecification/plantuml/GitBookOverview.puml?version=5)
+![GitBookOverview](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/tianocore-docs/edk2-TemplateSpecification/plantuml/GitBookOverview.puml?version=5)
 
 * [Register for Services](TianoCore-Documents-Services)
 * [Install Required Tools](TianoCore-Documents-Required-Tools) 
@@ -37,7 +38,7 @@ include:
   for each document change.
 
 * The GIT commit message for a document change must contain the list of 
-  hyperlinks to the TianoCore Bugzilla issue commit resolves.
+  hyperlinks to the TianoCore Bugzilla issues the commit resolves.
 
 * The TianoCore Bugzilla issue must contain a comment with the list of
   hyperlinks to GIT commits that resolve the issue.
@@ -49,9 +50,9 @@ With these three links in place, a developer reading a document published by
 the GitBook server can look at the Revision History to see what has changed.
 If there is a specific change they want to review, then the link to the 
 TianoCore Bugzilla issue can be followed.  This TianoCore Bugzilla issue
-provides a summary of the change and any discussion on change that was made,
+provides a summary of the change and any discussions on the change that was made,
 and in some cases may include links to edk2-devel mailing list discussions.
-One of the last comments in the TianoCore Bugzilla issue contains the links to
+One of the last comments in the TianoCore Bugzilla issue contains links to
 the GitHub commits.  Each of these links can be followed to see the exact document
 content changes.  GitHub provides a color coded content change view for MarkDown
 files. 
@@ -81,10 +82,10 @@ release of the document.
                 release/0.10    /     \
                /--------------------------->
               /   release/0.30     
-             /-------------------->
-            /        release/1.00
-           /      /------------------>
-master    /      /
+             /   /----------------->
+            /   /     release/1.00
+           /   /   /------------------>
+master    /   /   /
 ---------------------------------------------------------------> Latest DRAFT
                                               \     /
                                                \--->
