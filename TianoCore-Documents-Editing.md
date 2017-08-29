@@ -150,6 +150,11 @@ these steps. Items in example commands surrounded by `<>` need to be substituted
 
   Use ebook viewer to review `book.mobi` and `book.epub`
 
+  **********
+  **Note:** The command `gitbook install` must be run once before any of the 
+  publish commands are used to install any required gitbook plugins.
+  **********
+
 * Commit changes to local branch using the Commit Message format that includes
   the link to the Bugzilla issue.  The following is an example from the 
   _EDK II Build Specification_.
