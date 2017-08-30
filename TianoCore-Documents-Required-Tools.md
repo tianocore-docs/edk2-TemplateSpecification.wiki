@@ -130,6 +130,12 @@
    gitbook serve
    ```
 
+   **********
+   **Note:** The `gitbook install` command must be run for each document 
+   repository that is cloned before any of the publish commands can be used.
+   This command installs gitbook plugins that a document requires.
+   **********
+
 2) Use a web browser to view HTML version at http://localhost:4000
 
 3) Use a web browser open the following files in the path
