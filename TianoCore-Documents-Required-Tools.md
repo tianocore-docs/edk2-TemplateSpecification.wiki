@@ -4,7 +4,7 @@
 * [Calibre](https://calibre-ebook.com)
 * [NPM](https://nodejs.org/en)
 * [gitbook-cli](https://github.com/GitbookIO/gitbook-cli)
-* PDF Viewer
+* PDF Viewer: e.g. [Adobe](https://get.adobe.com/reader/) or [Foxit](https://www.foxitsoftware.com/pdf-reader/)
 
 # Optional Tools
 
