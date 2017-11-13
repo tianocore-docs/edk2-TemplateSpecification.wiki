@@ -2,7 +2,7 @@
 
 * [GIT](https://git-scm.com)
 * [Calibre](https://calibre-ebook.com)
-* [NPM](https://nodejs.org/en)
+* [NPM & Node.js](https://www.npmjs.com/get-npm)
 * [gitbook-cli](https://github.com/GitbookIO/gitbook-cli)
 * PDF Viewer: e.g. [Adobe](https://get.adobe.com/reader/) or [Foxit](https://www.foxitsoftware.com/pdf-reader/)
 
