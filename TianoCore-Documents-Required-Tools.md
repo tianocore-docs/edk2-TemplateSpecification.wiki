@@ -9,7 +9,7 @@
 # Optional Tools
 
 * [GitBook Editor](https://www.gitbook.com/editor)
-* [Pandoc](http://pandoc.org)
+* [Pandoc / LaTeX](http://pandoc.org)
 * [gitbook-convert](https://github.com/GitbookIO/gitbook-convert)
 
 # Installing Tools for Windows systems
