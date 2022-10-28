@@ -91,7 +91,7 @@ these steps. Items in example commands surrounded by `<>` need to be substituted
   of the release branch for the _EDK II Template Specification_, Revision 0.20.
 
   ```
-  git send-email --annotate --subject-prefix="edk2-TemplateSpecification" --to edk2-devel@lists.01.org master
+  git send-email --annotate --subject-prefix="edk2-TemplateSpecification" --to devel@edk2.groups.io master
   ```
 
 * Push the local release branch to the tianocore-docs repository. *WARNING*: This
