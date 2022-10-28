@@ -196,14 +196,14 @@ these steps. Items in example commands surrounded by `<>` need to be substituted
   difference view of each commit in the series from the developer's public branch.
 
   ``` 
-  git send-email --annotate --cover-letter --subject-prefix="edk2-BuildSpecification PATCH" --to edk2-devel@lists.01.org master
+  git send-email --annotate --cover-letter --subject-prefix="edk2-BuildSpecification PATCH" --to devel@edk2.groups.io master
   ```
 
   If addition versions need to be sent for review, then add `Vn` at the end of the subject.
   The following example is for patch review version 4.
 
   ```
-  git send-email --annotate --cover-letter --subject-prefix="edk2-BuildSpecification PATCH V4" --to edk2-devel@lists.01.org master
+  git send-email --annotate --cover-letter --subject-prefix="edk2-BuildSpecification PATCH V4" --to devel@edk2.groups.io master
   ```
 
   The following is an example of a cover letter.  Notice that `?w=1` is added to the end of
