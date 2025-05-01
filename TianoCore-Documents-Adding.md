@@ -10,11 +10,6 @@ to the tianocore-doc project.
      [GitHub TianoCore-Docs](https://github.com/tianocore-docs). The repository
      naming contention is `<project>-<title>`
 
-   * Create a new document in [GitBook TianoCore-Docs](https://www.gitbook.com/@edk2-docs)
-
-   * Link the new document in [GitBook TianoCore-Docs](https://www.gitbook.com/@edk2-docs)
-     to the document repository in [GitHub TianoCore-Docs](https://github.com/tianocore-docs).
-
    * Add links to the latest draft of the new document to the TianoCore Wiki pages.
 
    * Send reply to edk2-devel that the document has been added and that the new repository
