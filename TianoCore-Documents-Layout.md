@@ -7,6 +7,8 @@ The following shows the layout of files and directories for a document:
 
 ```
 ├──Document Repository
+    ├───CODEOWNERS               Required reviewers for document changes
+    ├───.github                  GitHub Actions used to publish documents
     ├───.gitignore               Ignore NPM files and local document builds
     ├───CONTRIBUTIONS.TXT        Tiano Contribution Agreement 1.1
     ├───LICENCE.TXT              BSD for Documentation
