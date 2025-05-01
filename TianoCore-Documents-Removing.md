@@ -8,8 +8,6 @@ from the tianocore-docs project.
 
    * Removes links to the document from TianoCore Wiki pages.
 
-   * Deletes the document from [GitBook TianoCore-Docs](https://www.gitbook.com/@edk2-docs)
-
    * Deletes the repository from [GitHub TianoCore-Docs](https://github.com/tianocore-docs).
 
    * Send reply to edk2-devel that the document has been removed.
