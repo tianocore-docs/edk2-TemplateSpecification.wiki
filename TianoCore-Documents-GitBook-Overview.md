@@ -1,4 +1,4 @@
-# Introduction
+# Introduction 
 
 The [TianoCore](http://www.tianocore.org) Project uses the GitBook Markdown
 source format for specification and are stored in GitHub repositories in the 
