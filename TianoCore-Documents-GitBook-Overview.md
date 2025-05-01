@@ -10,7 +10,7 @@ the relationships between the services and the types of activities that are perf
 by developers and administrators. The sections that follow provide the information 
 required to perform these activities.
 
-![GitBookOverview](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/tianocore-docs/edk2-TemplateSpecification/plantuml/GitBookOverview.puml)
+![GitBookOverview](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/tianocore-docs/edk2-TemplateSpecification/plantuml/GitBookOverview.puml)
 
 * [Register for Services](TianoCore-Documents-Services)
 * [Install Required Tools](TianoCore-Documents-Required-Tools) 
