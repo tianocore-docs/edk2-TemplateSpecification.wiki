@@ -7,7 +7,7 @@ in a comment block is ignored by GitBook and is not included in any published do
 The following is a link to a sample MarkDown(.md) file in the _EDK II Template Specification_
 with a file header comment block.
 
-https://raw.githubusercontent.com/tianocore-docs/edk2-TemplateSpecification/master/README.md
+https://raw.githubusercontent.com/tianocore-docs/edk2-TemplateSpecification/main/README.md
 
 The following is a template for a GitBook MarkDown(.md) file header comment block:
 
