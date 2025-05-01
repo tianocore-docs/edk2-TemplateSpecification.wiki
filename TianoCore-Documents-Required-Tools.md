@@ -8,7 +8,6 @@
 
 # Optional Tools
 
-* [GitBook Editor](https://www.gitbook.com/editor)
 * [Pandoc / LaTeX](http://pandoc.org)
 * [gitbook-convert](https://github.com/GitbookIO/gitbook-convert)
 
@@ -62,8 +61,6 @@
    npm install -g gitbook-convert
    ```
 
-3) Install GitBook Editor from https://www.gitbook.com/editor/windows
-
 # Installing Tools for UNIX-Like systems
 
 1) Configure proxies
@@ -109,8 +106,6 @@
    ```
    npm install gitbook-convert
    ```
-
-3) Install GitBook Editor from https://www.gitbook.com/editor/linux
 
 # Verify Tool Installation
 
